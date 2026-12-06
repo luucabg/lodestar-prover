@@ -139,7 +139,7 @@ If your project is using some provider type which is not among above list, you h
 
 ## Warnings
 
-- To use this prover the ethereum provider must support the `eth_getProof` method. Unfortunately, Infura does not currently support this endpoint. As an alternative, we suggest using Alchemy.
+- The execution RPC must support `eth_getProof` for the blocks your application reads. For Sepolia, check that `eth_chainId` returns `0xaa36a7` and that `eth_getProof` returns a non-empty `accountProof` at the block tag you need. Use the [Chain.Love](https://sepolia.eth.chain.love/toolbox/apis) Sepolia API directory to find candidate providers.
 
 ## Prerequisites
 
